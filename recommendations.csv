@@ -1,0 +1,2 @@
+Purge URL,Linked From (Source URL),Current Anchor Text,Recommended Destination URL
+http://localhost:8888/blogs/analytics/old-post/,http://localhost:8888/blogs/analytics/source-post/,Example anchor text,http://localhost:8888/blogs/analytics/new-post/ 
